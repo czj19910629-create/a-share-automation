@@ -1,0 +1,33 @@
+universe: hs300_csi500
+candidate_top_n: 10
+schedule_candidate: "0 9 * * 1-5"
+schedule_review: "30 15 * * 1-5"
+macro_fallback_enabled: true
+macro_cache_file: "data_cache/macro/latest_macro_snapshot.json"
+macro_history_file: "data_cache/macro/macro_history.jsonl"
+trade_root: "E:/trade"
+output_root: "output"
+log_file: "logs/app.log"
+run_meta_file: "logs/run_meta.jsonl"
+feishu_webhook: ""
+push_retry: 3
+push_retry_backoff_seconds: 2
+macro_symbols:
+  - dxy
+  - us10y
+  - usdcnh
+  - a50
+  - crude_oil
+  - gold
+  - copper
+  - vix
+  - hs_tech
+  - cny_fix
+  - northbound
+factor_weights:
+  mom_20: 0.30
+  mom_60: 0.25
+  ma_structure: 0.20
+  high_dist_20: 0.10
+  amt_health: 0.10
+  drawdown_ctrl: 0.05
